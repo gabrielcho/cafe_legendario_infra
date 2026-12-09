@@ -6,11 +6,11 @@ resource "vercel_project" "frontend" {
   build_command    = "npm run build"
   output_directory = "dist"
 
-  git_repository = {
+  git_repository = var.github_repo != null && var.github_repo != "" ? {
     type              = "github"
     repo              = var.github_repo
     production_branch = var.production_branch
-  }
+  } : null
 }
 
 resource "vercel_project_environment_variable" "visits_api_url" {

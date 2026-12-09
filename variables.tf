@@ -18,8 +18,9 @@ variable "project_name" {
 }
 
 variable "github_repo" {
-  description = "Repositorio de GitHub en formato owner/repo (ej. usuario/Cafe_Legendario)."
+  description = "Repositorio de GitHub en formato owner/repo (opcional si despliegas desde GitHub Actions)."
   type        = string
+  default     = null
 }
 
 variable "production_branch" {
