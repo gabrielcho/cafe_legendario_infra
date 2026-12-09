@@ -12,3 +12,8 @@ output "default_url" {
   description = "URL por defecto asignada por Vercel."
   value       = "https://${vercel_project.frontend.name}.vercel.app"
 }
+
+output "custom_domains" {
+  description = "Dominios personalizados asociados al proyecto en Vercel."
+  value       = [for d in vercel_project_domain.custom : d.domain]
+}

@@ -39,8 +39,13 @@ variable "api_url" {
   default     = ""
 }
 
-variable "custom_domain" {
-  description = "Dominio personalizado opcional para el frontend en Vercel."
-  type        = string
-  default     = null
+variable "custom_domains" {
+  description = "Lista de dominios personalizados para asociar al proyecto en Vercel (con redirección o rama opcional)."
+  type = list(object({
+    domain               = string
+    redirect             = optional(string)
+    redirect_status_code = optional(number)
+    git_branch           = optional(string)
+  }))
+  default = []
 }

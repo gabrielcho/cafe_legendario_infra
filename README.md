@@ -9,7 +9,7 @@ Infraestructura como código (IaC) con Terraform para aprovisionar y configurar 
 - `vercel_project.frontend`: proyecto Vite conectado al repositorio de GitHub (`main` como rama de producción).
 - `vercel_project_environment_variable.visits_api_url`: inyecta `VITE_VISITS_API_URL` en `production`, `preview` y `development`.
 - `vercel_project_environment_variable.api_url` (opcional): inyecta `VITE_API_URL` si se define `api_url`.
-- `vercel_project_domain.custom` (opcional): asocia un dominio personalizado si se define `custom_domain`.
+- `vercel_project_domain.custom` (opcional): asocia uno o más dominios personalizados (con redirección o rama opcional) mediante `custom_domains`.
 
 ## Uso
 

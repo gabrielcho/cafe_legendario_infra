@@ -2,4 +2,14 @@ github_repo    = "tu-usuario/Cafe_Legendario"
 project_name   = "cafe-legendario"
 visits_api_url = "https://api-cafe-legendario.tu-dominio.com"
 # vercel_team_id = "team_xxxxxxxxx"
-# custom_domain  = "cafelegendario.com"
+
+# custom_domains = [
+#   {
+#     domain = "cafelegendario.com"
+#   },
+#   {
+#     domain               = "www.cafelegendario.com"
+#     redirect             = "cafelegendario.com"
+#     redirect_status_code = 308
+#   }
+# ]

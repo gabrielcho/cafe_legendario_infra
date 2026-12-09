@@ -30,8 +30,11 @@ resource "vercel_project_environment_variable" "api_url" {
 }
 
 resource "vercel_project_domain" "custom" {
-  count = var.custom_domain != null && var.custom_domain != "" ? 1 : 0
+  for_each = { for d in var.custom_domains : d.domain => d }
 
-  project_id = vercel_project.frontend.id
-  domain     = var.custom_domain
+  project_id           = vercel_project.frontend.id
+  domain               = each.value.domain
+  redirect             = each.value.redirect
+  redirect_status_code = each.value.redirect_status_code
+  git_branch           = each.value.git_branch
 }
