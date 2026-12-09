@@ -41,7 +41,7 @@ variable "api_url" {
 }
 
 variable "custom_domains" {
-  description = "Lista de dominios personalizados para asociar al proyecto en Vercel (con redirección o rama opcional)."
+  description = "Lista de dominios personalizados de producción para asociar al proyecto en Vercel (con redirección o rama opcional)."
   type = list(object({
     domain               = string
     redirect             = optional(string)
@@ -49,4 +49,16 @@ variable "custom_domains" {
     git_branch           = optional(string)
   }))
   default = []
+}
+
+variable "preview_domain" {
+  description = "Dominio personalizado opcional para el ambiente Green/preview (ej. preview-cafe.lyce.co)."
+  type        = string
+  default     = null
+}
+
+variable "preview_environment_name" {
+  description = "Nombre del Custom Environment en Vercel para el despliegue Green (no puede ser production/preview/development)."
+  type        = string
+  default     = "green"
 }

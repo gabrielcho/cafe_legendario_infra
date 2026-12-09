@@ -5,11 +5,7 @@ visits_api_url = "https://api-cafe-legendario.tu-dominio.com"
 
 # custom_domains = [
 #   {
-#     domain = "cafelegendario.com"
-#   },
-#   {
-#     domain               = "www.cafelegendario.com"
-#     redirect             = "cafelegendario.com"
-#     redirect_status_code = 308
+#     domain = "cafe.lyce.co"
 #   }
 # ]
+# preview_domain = "preview-cafe.lyce.co"
