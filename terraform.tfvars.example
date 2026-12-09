@@ -1,0 +1,5 @@
+github_repo    = "tu-usuario/Cafe_Legendario"
+project_name   = "cafe-legendario"
+visits_api_url = "https://api-cafe-legendario.tu-dominio.com"
+# vercel_team_id = "team_xxxxxxxxx"
+# custom_domain  = "cafelegendario.com"

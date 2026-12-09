@@ -1,0 +1,14 @@
+output "project_id" {
+  description = "ID del proyecto creado en Vercel."
+  value       = vercel_project.frontend.id
+}
+
+output "project_name" {
+  description = "Nombre del proyecto en Vercel."
+  value       = vercel_project.frontend.name
+}
+
+output "default_url" {
+  description = "URL por defecto asignada por Vercel."
+  value       = "https://${vercel_project.frontend.name}.vercel.app"
+}
