@@ -17,8 +17,3 @@ output "custom_domains" {
   description = "Dominios personalizados asociados al proyecto en Vercel."
   value       = [for d in vercel_project_domain.custom : d.domain]
 }
-
-output "preview_domain" {
-  description = "Dominio personalizado del ambiente Green/preview."
-  value       = length(vercel_project_domain.preview) > 0 ? vercel_project_domain.preview[0].domain : null
-}

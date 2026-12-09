@@ -50,15 +50,3 @@ variable "custom_domains" {
   }))
   default = []
 }
-
-variable "preview_domain" {
-  description = "Dominio personalizado opcional para el ambiente Green/preview (ej. preview-cafe.lyce.co)."
-  type        = string
-  default     = null
-}
-
-variable "preview_environment_name" {
-  description = "Nombre del Custom Environment en Vercel para el despliegue Green (no puede ser production/preview/development)."
-  type        = string
-  default     = "green"
-}
